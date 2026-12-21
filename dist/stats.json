@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-20T09:32:19+00:00",
+  "generated_at": "2026-12-21T10:51:38+00:00",
   "source_count": 3,
-  "unique_domains_before_parent_collapse": 71890,
-  "unique_domains_after_parent_collapse": 71594,
+  "unique_domains_before_parent_collapse": 72230,
+  "unique_domains_after_parent_collapse": 71935,
   "unique_advanced_rules": 0,
-  "output_rules": 71594,
-  "output_sha256": "4ed6b255bfb4ee958bcf7fe369f761fb4cd8ec2333ef2448c46085ad8d88155a",
+  "output_rules": 71935,
+  "output_sha256": "a94e90b7f9e17f06d60f96a72b7a9a85aac90cab5149772793635bdf3d5a7b87",
   "sources": [
     {
       "name": "OISD Small",
       "url": "https://small.oisd.nl/",
-      "bytes": 1546550,
-      "sha256": "a9ab32de29903558c8c4e4e00ce1c6e598766357a3038c27d7618b32caca16f7",
-      "parsed_lines": 68835,
-      "unique_domains": 68835,
+      "bytes": 1553079,
+      "sha256": "c4aa1156f599f5b66b19a7de5d1707274cf8c0f0d01fef7b8f81e02f9d314d94",
+      "parsed_lines": 69121,
+      "unique_domains": 69121,
       "unique_advanced_rules": 0
     },
     {
@@ -28,10 +28,10 @@
     {
       "name": "URLHaus Malicious URL Blocklist",
       "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_11.txt",
-      "bytes": 64108,
-      "sha256": "f2433ac069d7015a6ce252175212c80f5059dc5773fc5f7485c59019c98dedd9",
-      "parsed_lines": 2703,
-      "unique_domains": 2703,
+      "bytes": 65788,
+      "sha256": "9b191f2a3c07d6e9a33f9bb3cb494b245c87de6112e325f62eb0a898e2435067",
+      "parsed_lines": 2757,
+      "unique_domains": 2757,
       "unique_advanced_rules": 0
     }
   ]
