@@ -1,37 +1,37 @@
 {
-  "generated_at": "2026-12-25T10:46:23+00:00",
+  "generated_at": "2026-12-26T10:16:16+00:00",
   "source_count": 3,
-  "unique_domains_before_parent_collapse": 73002,
-  "unique_domains_after_parent_collapse": 72708,
+  "unique_domains_before_parent_collapse": 73195,
+  "unique_domains_after_parent_collapse": 72897,
   "unique_advanced_rules": 0,
-  "output_rules": 72708,
-  "output_sha256": "645e0fc7e6ccb5dd45f18ee7eb82daaab1f17953b7cbe97e788cc0affdaf7c87",
+  "output_rules": 72897,
+  "output_sha256": "61e1a7a22a3aebdd6e7269cd8703e233cb63f15a034c478e1bcc646e39ae554d",
   "sources": [
     {
       "name": "OISD Small",
       "url": "https://small.oisd.nl/",
-      "bytes": 1567446,
-      "sha256": "c428fcbd20a712c7719a3259a543e17699993b82d4c06c466900129f818d80d9",
-      "parsed_lines": 69742,
-      "unique_domains": 69742,
+      "bytes": 1569327,
+      "sha256": "f1af7c73cfdb67709cfab8661011fa53580f719f77dc2c52a2004129a0002c54",
+      "parsed_lines": 69819,
+      "unique_domains": 69819,
       "unique_advanced_rules": 0
     },
     {
       "name": "AWAvenue Ads Rule",
       "url": "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt",
-      "bytes": 23775,
-      "sha256": "a49cc55c3f4e446b0cbb486914c231317261b93be3d8f1b38bb45d3a85f3ee5c",
-      "parsed_lines": 980,
-      "unique_domains": 977,
+      "bytes": 24129,
+      "sha256": "71d54c48fa247c54bf187ff1ed3c947194aac01d9bef22888d33eeb5459ebacc",
+      "parsed_lines": 996,
+      "unique_domains": 991,
       "unique_advanced_rules": 0
     },
     {
       "name": "URLHaus Malicious URL Blocklist",
       "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_11.txt",
-      "bytes": 71549,
-      "sha256": "e7c35d6fb554850cdf5f9cf3e1638220ce39e32bb0b50de90fb95a2887e14bfc",
-      "parsed_lines": 2908,
-      "unique_domains": 2908,
+      "bytes": 73984,
+      "sha256": "c3b4d79e8fb2e2816e45e3d647a5cc8b919096c5b046f124c4fa6b075570ef15",
+      "parsed_lines": 3010,
+      "unique_domains": 3010,
       "unique_advanced_rules": 0
     }
   ]
